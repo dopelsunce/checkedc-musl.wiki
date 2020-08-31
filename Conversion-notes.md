@@ -11,8 +11,8 @@ In these 54 files, 7 are standard libc header files in the `include` folder, and
 
 The number of functions/structs converted for each musl header is shown below.
 
-|header|\#functions|\#structs|
-|:---|---:|---:|---:|---:|
+| header|\#functions|\#structs|
+| :--- | ---:|---:|---:|---:|
 |sys/socket.h|18|3|
 |arpa/nameser.h|9|2|
 |resolv.h|8|1|
