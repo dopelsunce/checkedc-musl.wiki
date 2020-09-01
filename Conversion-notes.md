@@ -11,16 +11,16 @@ In these 54 files, 7 are standard libc header files in the `include` folder, and
 
 The number of functions/structs converted for each musl header is shown below.
 
-| header|\#functions|\#structs|
-| :--- | ---:|---:|---:|---:|
-|sys/socket.h|18|3|
-|arpa/nameser.h|9|2|
-|resolv.h|8|1|
-|netdb.h|9|1|
-|arpa/inet.h|5|0|
-|errno.h|1|0|
-|ifaddrs.h|0|1|
-|__Total__|50|8|
+| header         | \#functions | \#structs |
+| :------------- | ----------: | --------: |
+| sys/socket.h   |          18 |         3 |
+| arpa/nameser.h |           9 |         2 |
+| resolv.h       |           8 |         1 |
+| netdb.h        |           9 |         1 |
+| arpa/inet.h    |           5 |         0 |
+| errno.h        |           1 |         0 |
+| ifaddrs.h      |           0 |         1 |
+| **Total**      |          50 |         8 |
 
 I also added one test for function `dn_comp` in the checkedc-libc-test repo.
 
